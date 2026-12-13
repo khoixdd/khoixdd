@@ -1,11 +1,11 @@
-name: Contribution snake
+name: Profile banner and contribution snake
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '13 1,6,10,12,18,22 * * *'
 
 permissions:
   contents: write
@@ -36,7 +36,10 @@ jobs:
             }' --jq '.data.user.contributionsCollection.contributionCalendar' |
             python3 .github/snake.py > "$RUNNER_TEMP/snake.svg"
 
-      - name: Update the image on the output branch
+      - name: Render the banner in Vietnam time
+        run: python3 .github/banner.py > "$RUNNER_TEMP/banner.svg"
+
+      - name: Update the images on the output branch
         shell: bash
         run: |
           if git ls-remote --exit-code --heads origin output; then
@@ -46,9 +49,10 @@ jobs:
             git switch --orphan output
           fi
           cp "$RUNNER_TEMP/snake.svg" snake.svg
-          git add -- snake.svg
+          cp "$RUNNER_TEMP/banner.svg" banner.svg
+          git add -- snake.svg banner.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh contribution snake"
+          git commit -m "Refresh banner and contribution snake"
           git push origin HEAD:output

@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/dusk.svg" alt="khoixdd · Computer Science — a pixel sunset over a mountain lake">
+  <img width="100%" src="https://raw.githubusercontent.com/khoixdd/khoixdd/output/banner.svg" alt="khoixdd · Computer Science — a pixel cat by a mountain lake, following the time in Vietnam">
 </p>
 
 <p align="center">
