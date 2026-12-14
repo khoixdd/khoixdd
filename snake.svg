@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="912" height="208" viewBox="0 0 912 208">
-<title>87 contributions · 30 active days · 5-day streak</title>
-<desc>GitHub activity from 2025-12-14 through 2026-12-13. Each column is one week.</desc>
+<title>74 contributions · 30 active days · 5-day streak</title>
+<desc>GitHub activity from 2025-12-14 through 2026-12-14. Each column is one week.</desc>
 <defs><clipPath id="board"><rect x="-2" y="-2" width="852" height="116" rx="4"/></clipPath></defs>
 <style>
 text {font: bold 19px monospace; fill: #f7ecff}
@@ -135,7 +135,7 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect width="912" height="208" rx="14" fill="#14152f"/>
 <g transform="translate(47 29) scale(2)" fill="#cf9eff">
 <path d="M0 0h5v5H0zM7 0h5v5H7zM0 7h5v5H0zM7 7h5v5H7z"/></g>
-<text x="86" y="48">87 contributions</text>
+<text x="86" y="48">74 contributions</text>
 <g transform="translate(356 28) scale(2)" fill="#68f5d6">
 <path d="M2 0h2v2h5V0h2v2h2v11H0V2h2zM2 5v6h9V5zM4 7h2v2H4zM7 7h2v2H7z" fill-rule="evenodd"/></g>
 <text x="396" y="48">30 active days</text>
@@ -567,8 +567,9 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="818" y="98" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d105"/>
 <style>@keyframes d105{0%{opacity:1}79.5455%,100%{opacity:0}}</style>
 <rect x="834" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="2" width="12" height="12" rx="3" fill="#ff927f" class="dot" style="animation-name:d112"/>
+<rect x="834" y="2" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d112"/>
 <style>@keyframes d112{0%{opacity:1}84.8485%,100%{opacity:0}}</style>
+<rect x="834" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <g transform="translate(16 48)" class="body" style="animation-delay:-0.62500s">
 <rect x="2" y="2" width="12" height="12" rx="4" fill="#358794"/>
 </g>
