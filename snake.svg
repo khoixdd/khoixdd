@@ -1,135 +1,124 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="912" height="208" viewBox="0 0 912 208">
-<title>73 contributions · 28 active days · 0-day streak</title>
-<desc>GitHub activity from 2025-12-21 through 2026-12-26. Each column is one week.</desc>
+<title>73 contributions · 26 active days · 0-day streak</title>
+<desc>GitHub activity from 2025-12-28 through 2026-12-27. Each column is one week.</desc>
 <defs><clipPath id="board"><rect x="-2" y="-2" width="852" height="116" rx="4"/></clipPath></defs>
 <style>
 text {font: bold 19px monospace; fill: #f7ecff}
 @media (prefers-reduced-motion: no-preference) {
-.body {animation: move 16.75000s linear infinite backwards}
-.dot {animation-duration:16.75000s; animation-delay:-1.25000s; animation-timing-function:step-end; animation-iteration-count:infinite}
+.body {animation: move 15.37500s linear infinite backwards}
+.dot {animation-duration:15.37500s; animation-delay:-1.25000s; animation-timing-function:step-end; animation-iteration-count:infinite}
 @keyframes move {
-0.0000%{transform:translate(-16px,0px)}
-0.7463%{transform:translate(0px,0px)}
-1.4925%{transform:translate(0px,16px)}
-2.2388%{transform:translate(0px,32px)}
-2.9851%{transform:translate(16px,32px)}
-3.7313%{transform:translate(16px,48px)}
-4.4776%{transform:translate(32px,48px)}
-5.2239%{transform:translate(48px,48px)}
-5.9701%{transform:translate(64px,48px)}
-6.7164%{transform:translate(80px,48px)}
-7.4627%{transform:translate(96px,48px)}
-8.2090%{transform:translate(112px,48px)}
-8.9552%{transform:translate(128px,48px)}
-9.7015%{transform:translate(144px,48px)}
-10.4478%{transform:translate(160px,48px)}
-11.1940%{transform:translate(176px,48px)}
-11.9403%{transform:translate(192px,48px)}
-12.6866%{transform:translate(208px,48px)}
-13.4328%{transform:translate(224px,48px)}
-14.1791%{transform:translate(240px,48px)}
-14.9254%{transform:translate(256px,48px)}
-15.6716%{transform:translate(272px,48px)}
-16.4179%{transform:translate(288px,48px)}
-17.1642%{transform:translate(304px,48px)}
-17.9104%{transform:translate(320px,48px)}
-18.6567%{transform:translate(336px,48px)}
-19.4030%{transform:translate(352px,48px)}
-20.1493%{transform:translate(368px,48px)}
-20.8955%{transform:translate(384px,48px)}
-21.6418%{transform:translate(384px,64px)}
-22.3881%{transform:translate(400px,64px)}
-23.1343%{transform:translate(400px,48px)}
-23.8806%{transform:translate(400px,32px)}
-24.6269%{transform:translate(400px,16px)}
-25.3731%{transform:translate(400px,0px)}
-26.1194%{transform:translate(416px,0px)}
-26.8657%{transform:translate(416px,16px)}
-27.6119%{transform:translate(416px,32px)}
-28.3582%{transform:translate(416px,48px)}
-29.1045%{transform:translate(416px,64px)}
-29.8507%{transform:translate(416px,80px)}
-30.5970%{transform:translate(432px,80px)}
-31.3433%{transform:translate(432px,64px)}
-32.0896%{transform:translate(432px,48px)}
-32.8358%{transform:translate(432px,32px)}
-33.5821%{transform:translate(432px,16px)}
-34.3284%{transform:translate(432px,0px)}
-35.0746%{transform:translate(448px,0px)}
-35.8209%{transform:translate(448px,16px)}
-36.5672%{transform:translate(448px,32px)}
-37.3134%{transform:translate(448px,48px)}
-38.0597%{transform:translate(464px,48px)}
-38.8060%{transform:translate(464px,64px)}
-39.5522%{transform:translate(464px,80px)}
-40.2985%{transform:translate(480px,80px)}
-41.0448%{transform:translate(480px,96px)}
-41.7910%{transform:translate(496px,96px)}
-42.5373%{transform:translate(512px,96px)}
-43.2836%{transform:translate(512px,80px)}
-44.0299%{transform:translate(512px,64px)}
-44.7761%{transform:translate(512px,48px)}
-45.5224%{transform:translate(512px,32px)}
-46.2687%{transform:translate(512px,16px)}
-47.0149%{transform:translate(528px,16px)}
-47.7612%{transform:translate(528px,32px)}
-48.5075%{transform:translate(528px,48px)}
-49.2537%{transform:translate(528px,64px)}
-50.0000%{transform:translate(544px,64px)}
-50.7463%{transform:translate(544px,48px)}
-51.4925%{transform:translate(544px,32px)}
-52.2388%{transform:translate(544px,16px)}
-52.9851%{transform:translate(560px,16px)}
-53.7313%{transform:translate(560px,32px)}
-54.4776%{transform:translate(560px,48px)}
-55.2239%{transform:translate(560px,64px)}
-55.9701%{transform:translate(560px,80px)}
-56.7164%{transform:translate(560px,96px)}
-57.4627%{transform:translate(576px,96px)}
-58.2090%{transform:translate(576px,80px)}
-58.9552%{transform:translate(576px,64px)}
-59.7015%{transform:translate(576px,48px)}
-60.4478%{transform:translate(592px,48px)}
-61.1940%{transform:translate(608px,48px)}
-61.9403%{transform:translate(624px,48px)}
-62.6866%{transform:translate(640px,48px)}
-63.4328%{transform:translate(656px,48px)}
-64.1791%{transform:translate(672px,48px)}
-64.9254%{transform:translate(688px,48px)}
-65.6716%{transform:translate(688px,64px)}
-66.4179%{transform:translate(704px,64px)}
-67.1642%{transform:translate(720px,64px)}
-67.9104%{transform:translate(720px,48px)}
-68.6567%{transform:translate(736px,48px)}
-69.4030%{transform:translate(752px,48px)}
-70.1493%{transform:translate(768px,48px)}
-70.8955%{transform:translate(768px,32px)}
-71.6418%{transform:translate(768px,16px)}
-72.3881%{transform:translate(784px,16px)}
-73.1343%{transform:translate(800px,16px)}
-73.8806%{transform:translate(800px,32px)}
-74.6269%{transform:translate(800px,48px)}
-75.3731%{transform:translate(800px,64px)}
-76.1194%{transform:translate(800px,80px)}
-76.8657%{transform:translate(800px,96px)}
-77.6119%{transform:translate(816px,96px)}
-78.3582%{transform:translate(816px,80px)}
-79.1045%{transform:translate(816px,64px)}
-79.8507%{transform:translate(816px,48px)}
-80.5970%{transform:translate(816px,32px)}
-81.3433%{transform:translate(816px,16px)}
-82.0896%{transform:translate(816px,0px)}
-82.8358%{transform:translate(832px,0px)}
-83.5821%{transform:translate(832px,16px)}
-84.3284%{transform:translate(832px,32px)}
-85.0746%{transform:translate(832px,48px)}
-85.8209%{transform:translate(848px,48px)}
-86.5672%{transform:translate(864px,48px)}
-87.3134%{transform:translate(880px,48px)}
-88.0597%{transform:translate(896px,48px)}
-88.8060%{transform:translate(912px,48px)}
-89.5522%{transform:translate(928px,48px)}
-90.2985%{transform:translate(944px,48px)}
+0.0000%{transform:translate(-16px,48px)}
+0.8130%{transform:translate(0px,48px)}
+1.6260%{transform:translate(16px,48px)}
+2.4390%{transform:translate(32px,48px)}
+3.2520%{transform:translate(48px,48px)}
+4.0650%{transform:translate(64px,48px)}
+4.8780%{transform:translate(80px,48px)}
+5.6911%{transform:translate(96px,48px)}
+6.5041%{transform:translate(112px,48px)}
+7.3171%{transform:translate(128px,48px)}
+8.1301%{transform:translate(144px,48px)}
+8.9431%{transform:translate(160px,48px)}
+9.7561%{transform:translate(176px,48px)}
+10.5691%{transform:translate(192px,48px)}
+11.3821%{transform:translate(208px,48px)}
+12.1951%{transform:translate(224px,48px)}
+13.0081%{transform:translate(240px,48px)}
+13.8211%{transform:translate(256px,48px)}
+14.6341%{transform:translate(272px,48px)}
+15.4472%{transform:translate(288px,48px)}
+16.2602%{transform:translate(304px,48px)}
+17.0732%{transform:translate(320px,48px)}
+17.8862%{transform:translate(336px,48px)}
+18.6992%{transform:translate(352px,48px)}
+19.5122%{transform:translate(368px,48px)}
+20.3252%{transform:translate(368px,64px)}
+21.1382%{transform:translate(384px,64px)}
+21.9512%{transform:translate(384px,80px)}
+22.7642%{transform:translate(400px,80px)}
+23.5772%{transform:translate(400px,64px)}
+24.3902%{transform:translate(400px,48px)}
+25.2033%{transform:translate(400px,32px)}
+26.0163%{transform:translate(400px,16px)}
+26.8293%{transform:translate(400px,0px)}
+27.6423%{transform:translate(416px,0px)}
+28.4553%{transform:translate(416px,16px)}
+29.2683%{transform:translate(416px,32px)}
+30.0813%{transform:translate(432px,32px)}
+30.8943%{transform:translate(432px,48px)}
+31.7073%{transform:translate(448px,48px)}
+32.5203%{transform:translate(448px,64px)}
+33.3333%{transform:translate(448px,80px)}
+34.1463%{transform:translate(448px,96px)}
+34.9593%{transform:translate(464px,96px)}
+35.7724%{transform:translate(464px,80px)}
+36.5854%{transform:translate(480px,80px)}
+37.3984%{transform:translate(480px,96px)}
+38.2114%{transform:translate(496px,96px)}
+39.0244%{transform:translate(512px,96px)}
+39.8374%{transform:translate(512px,80px)}
+40.6504%{transform:translate(512px,64px)}
+41.4634%{transform:translate(512px,48px)}
+42.2764%{transform:translate(512px,32px)}
+43.0894%{transform:translate(512px,16px)}
+43.9024%{transform:translate(528px,16px)}
+44.7154%{transform:translate(528px,32px)}
+45.5285%{transform:translate(528px,48px)}
+46.3415%{transform:translate(544px,48px)}
+47.1545%{transform:translate(544px,32px)}
+47.9675%{transform:translate(544px,16px)}
+48.7805%{transform:translate(560px,16px)}
+49.5935%{transform:translate(560px,32px)}
+50.4065%{transform:translate(560px,48px)}
+51.2195%{transform:translate(560px,64px)}
+52.0325%{transform:translate(560px,80px)}
+52.8455%{transform:translate(560px,96px)}
+53.6585%{transform:translate(576px,96px)}
+54.4715%{transform:translate(576px,80px)}
+55.2846%{transform:translate(576px,64px)}
+56.0976%{transform:translate(576px,48px)}
+56.9106%{transform:translate(592px,48px)}
+57.7236%{transform:translate(608px,48px)}
+58.5366%{transform:translate(624px,48px)}
+59.3496%{transform:translate(640px,48px)}
+60.1626%{transform:translate(656px,48px)}
+60.9756%{transform:translate(672px,48px)}
+61.7886%{transform:translate(672px,64px)}
+62.6016%{transform:translate(688px,64px)}
+63.4146%{transform:translate(704px,64px)}
+64.2276%{transform:translate(704px,48px)}
+65.0407%{transform:translate(720px,48px)}
+65.8537%{transform:translate(736px,48px)}
+66.6667%{transform:translate(752px,48px)}
+67.4797%{transform:translate(752px,32px)}
+68.2927%{transform:translate(752px,16px)}
+69.1057%{transform:translate(768px,16px)}
+69.9187%{transform:translate(768px,32px)}
+70.7317%{transform:translate(768px,48px)}
+71.5447%{transform:translate(768px,64px)}
+72.3577%{transform:translate(768px,80px)}
+73.1707%{transform:translate(768px,96px)}
+73.9837%{transform:translate(784px,96px)}
+74.7967%{transform:translate(784px,80px)}
+75.6098%{transform:translate(784px,64px)}
+76.4228%{transform:translate(784px,48px)}
+77.2358%{transform:translate(784px,32px)}
+78.0488%{transform:translate(784px,16px)}
+78.8618%{transform:translate(784px,0px)}
+79.6748%{transform:translate(800px,0px)}
+80.4878%{transform:translate(800px,16px)}
+81.3008%{transform:translate(800px,32px)}
+82.1138%{transform:translate(816px,32px)}
+82.9268%{transform:translate(816px,48px)}
+83.7398%{transform:translate(832px,48px)}
+84.5528%{transform:translate(848px,48px)}
+85.3659%{transform:translate(864px,48px)}
+86.1789%{transform:translate(880px,48px)}
+86.9919%{transform:translate(896px,48px)}
+87.8049%{transform:translate(912px,48px)}
+88.6179%{transform:translate(928px,48px)}
+89.4309%{transform:translate(944px,48px)}
 100%{transform:translate(944px,48px)}
 }
 }
@@ -140,19 +129,15 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <text x="86" y="48">73 contributions</text>
 <g transform="translate(356 28) scale(2)" fill="#68f5d6">
 <path d="M2 0h2v2h5V0h2v2h2v11H0V2h2zM2 5v6h9V5zM4 7h2v2H4zM7 7h2v2H7z" fill-rule="evenodd"/></g>
-<text x="396" y="48">28 active days</text>
+<text x="396" y="48">26 active days</text>
 <g transform="translate(652 26) scale(2)">
 <path fill="#ff877e" d="M5 0h2v2h2v3h2V4h1v3h1v5h-2v2H2v-2H0V7h2V5h1v2h1V4h1z"/>
 <path fill="#ffdf91" d="M6 7h1v2h2v2h1v2H9v1H4v-1H3v-2h2V9h1z"/></g>
 <text x="691" y="48">0-day streak</text>
 <g transform="translate(32 73)" clip-path="url(#board)">
 <rect x="2" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="2" y="2" width="12" height="12" rx="3" fill="#d46d99" class="dot" style="animation-name:d1"/>
-<style>@keyframes d1{0%{opacity:1}0.7463%,100%{opacity:0}}</style>
 <rect x="2" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="2" y="34" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="2" y="34" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d3"/>
-<style>@keyframes d3{0%{opacity:1}2.2388%,100%{opacity:0}}</style>
 <rect x="2" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="2" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="2" y="82" width="12" height="12" rx="3" fill="#292746"/>
@@ -323,41 +308,41 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="386" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="386" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="386" y="66" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="386" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d26"/>
+<style>@keyframes d26{0%{opacity:1}21.1382%,100%{opacity:0}}</style>
 <rect x="386" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="386" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="402" y="2" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="402" y="2" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d33"/>
+<style>@keyframes d33{0%{opacity:1}26.8293%,100%{opacity:0}}</style>
 <rect x="402" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="402" y="34" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="402" y="34" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d31"/>
+<style>@keyframes d31{0%{opacity:1}25.2033%,100%{opacity:0}}</style>
 <rect x="402" y="50" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="402" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d30"/>
+<style>@keyframes d30{0%{opacity:1}24.3902%,100%{opacity:0}}</style>
 <rect x="402" y="66" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="402" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d30"/>
-<style>@keyframes d30{0%{opacity:1}22.3881%,100%{opacity:0}}</style>
 <rect x="402" y="82" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="402" y="82" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d28"/>
+<style>@keyframes d28{0%{opacity:1}22.7642%,100%{opacity:0}}</style>
 <rect x="402" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="418" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="418" y="2" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d35"/>
-<style>@keyframes d35{0%{opacity:1}26.1194%,100%{opacity:0}}</style>
+<rect x="418" y="2" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d34"/>
+<style>@keyframes d34{0%{opacity:1}27.6423%,100%{opacity:0}}</style>
 <rect x="418" y="18" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="418" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d35"/>
+<style>@keyframes d35{0%{opacity:1}28.4553%,100%{opacity:0}}</style>
 <rect x="418" y="34" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="418" y="34" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d37"/>
-<style>@keyframes d37{0%{opacity:1}27.6119%,100%{opacity:0}}</style>
+<rect x="418" y="34" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d36"/>
+<style>@keyframes d36{0%{opacity:1}29.2683%,100%{opacity:0}}</style>
 <rect x="418" y="50" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="418" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d38"/>
-<style>@keyframes d38{0%{opacity:1}28.3582%,100%{opacity:0}}</style>
 <rect x="418" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="418" y="82" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="418" y="82" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d40"/>
-<style>@keyframes d40{0%{opacity:1}29.8507%,100%{opacity:0}}</style>
 <rect x="418" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="434" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="434" y="2" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d46"/>
-<style>@keyframes d46{0%{opacity:1}34.3284%,100%{opacity:0}}</style>
 <rect x="434" y="18" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="434" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d45"/>
-<style>@keyframes d45{0%{opacity:1}33.5821%,100%{opacity:0}}</style>
 <rect x="434" y="34" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="434" y="34" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d44"/>
-<style>@keyframes d44{0%{opacity:1}32.8358%,100%{opacity:0}}</style>
 <rect x="434" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="434" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="434" y="82" width="12" height="12" rx="3" fill="#292746"/>
@@ -375,18 +360,18 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="466" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="466" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="466" y="82" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="466" y="82" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d44"/>
+<style>@keyframes d44{0%{opacity:1}35.7724%,100%{opacity:0}}</style>
 <rect x="466" y="98" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="466" y="98" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d43"/>
+<style>@keyframes d43{0%{opacity:1}34.9593%,100%{opacity:0}}</style>
 <rect x="482" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="482" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="482" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="482" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="482" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="482" y="82" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="482" y="82" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d54"/>
-<style>@keyframes d54{0%{opacity:1}40.2985%,100%{opacity:0}}</style>
 <rect x="482" y="98" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="482" y="98" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d55"/>
-<style>@keyframes d55{0%{opacity:1}41.0448%,100%{opacity:0}}</style>
 <rect x="498" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="498" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="498" y="34" width="12" height="12" rx="3" fill="#292746"/>
@@ -394,57 +379,57 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="498" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="498" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="498" y="98" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="498" y="98" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d47"/>
+<style>@keyframes d47{0%{opacity:1}38.2114%,100%{opacity:0}}</style>
 <rect x="514" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="514" y="18" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="514" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d53"/>
+<style>@keyframes d53{0%{opacity:1}43.0894%,100%{opacity:0}}</style>
 <rect x="514" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="514" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="514" y="66" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="514" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d50"/>
+<style>@keyframes d50{0%{opacity:1}40.6504%,100%{opacity:0}}</style>
 <rect x="514" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="514" y="98" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="514" y="98" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d57"/>
-<style>@keyframes d57{0%{opacity:1}42.5373%,100%{opacity:0}}</style>
 <rect x="530" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="530" y="18" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="530" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d63"/>
-<style>@keyframes d63{0%{opacity:1}47.0149%,100%{opacity:0}}</style>
 <rect x="530" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="530" y="50" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="530" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d56"/>
+<style>@keyframes d56{0%{opacity:1}45.5285%,100%{opacity:0}}</style>
 <rect x="530" y="66" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="530" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d66"/>
-<style>@keyframes d66{0%{opacity:1}49.2537%,100%{opacity:0}}</style>
 <rect x="530" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="530" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="546" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="546" y="18" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="546" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d59"/>
+<style>@keyframes d59{0%{opacity:1}47.9675%,100%{opacity:0}}</style>
 <rect x="546" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="546" y="50" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="546" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d68"/>
-<style>@keyframes d68{0%{opacity:1}50.7463%,100%{opacity:0}}</style>
 <rect x="546" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="546" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="546" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="562" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="562" y="18" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="562" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d71"/>
-<style>@keyframes d71{0%{opacity:1}52.9851%,100%{opacity:0}}</style>
 <rect x="562" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="562" y="50" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="562" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d62"/>
+<style>@keyframes d62{0%{opacity:1}50.4065%,100%{opacity:0}}</style>
 <rect x="562" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="562" y="82" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="562" y="82" width="12" height="12" rx="3" fill="#d46d99" class="dot" style="animation-name:d64"/>
+<style>@keyframes d64{0%{opacity:1}52.0325%,100%{opacity:0}}</style>
 <rect x="562" y="98" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="562" y="98" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d65"/>
+<style>@keyframes d65{0%{opacity:1}52.8455%,100%{opacity:0}}</style>
 <rect x="578" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="578" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="578" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="578" y="50" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="578" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d80"/>
-<style>@keyframes d80{0%{opacity:1}59.7015%,100%{opacity:0}}</style>
 <rect x="578" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="578" y="82" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="578" y="82" width="12" height="12" rx="3" fill="#d46d99" class="dot" style="animation-name:d78"/>
-<style>@keyframes d78{0%{opacity:1}58.2090%,100%{opacity:0}}</style>
 <rect x="578" y="98" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="578" y="98" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d77"/>
-<style>@keyframes d77{0%{opacity:1}57.4627%,100%{opacity:0}}</style>
 <rect x="594" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="594" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="594" y="34" width="12" height="12" rx="3" fill="#292746"/>
@@ -492,6 +477,8 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="690" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="690" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="690" y="66" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="690" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d77"/>
+<style>@keyframes d77{0%{opacity:1}62.6016%,100%{opacity:0}}</style>
 <rect x="690" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="690" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="706" y="2" width="12" height="12" rx="3" fill="#292746"/>
@@ -499,8 +486,6 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="706" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="706" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="706" y="66" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="706" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d89"/>
-<style>@keyframes d89{0%{opacity:1}66.4179%,100%{opacity:0}}</style>
 <rect x="706" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="706" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="722" y="2" width="12" height="12" rx="3" fill="#292746"/>
@@ -526,6 +511,8 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="754" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="770" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="770" y="18" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="770" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d85"/>
+<style>@keyframes d85{0%{opacity:1}69.1057%,100%{opacity:0}}</style>
 <rect x="770" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="770" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="770" y="66" width="12" height="12" rx="3" fill="#292746"/>
@@ -533,46 +520,38 @@ text {font: bold 19px monospace; fill: #f7ecff}
 <rect x="770" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="786" y="2" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="786" y="18" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="786" y="18" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d97"/>
-<style>@keyframes d97{0%{opacity:1}72.3881%,100%{opacity:0}}</style>
 <rect x="786" y="34" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="786" y="50" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="786" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d94"/>
+<style>@keyframes d94{0%{opacity:1}76.4228%,100%{opacity:0}}</style>
 <rect x="786" y="66" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="786" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d93"/>
+<style>@keyframes d93{0%{opacity:1}75.6098%,100%{opacity:0}}</style>
 <rect x="786" y="82" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="786" y="82" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d92"/>
+<style>@keyframes d92{0%{opacity:1}74.7967%,100%{opacity:0}}</style>
 <rect x="786" y="98" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="786" y="98" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d91"/>
+<style>@keyframes d91{0%{opacity:1}73.9837%,100%{opacity:0}}</style>
 <rect x="802" y="2" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="802" y="2" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d98"/>
+<style>@keyframes d98{0%{opacity:1}79.6748%,100%{opacity:0}}</style>
 <rect x="802" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="802" y="34" width="12" height="12" rx="3" fill="#292746"/>
+<rect x="802" y="34" width="12" height="12" rx="3" fill="#d46d99" class="dot" style="animation-name:d100"/>
+<style>@keyframes d100{0%{opacity:1}81.3008%,100%{opacity:0}}</style>
 <rect x="802" y="50" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="802" y="50" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d100"/>
-<style>@keyframes d100{0%{opacity:1}74.6269%,100%{opacity:0}}</style>
 <rect x="802" y="66" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="802" y="66" width="12" height="12" rx="3" fill="#955597" class="dot" style="animation-name:d101"/>
-<style>@keyframes d101{0%{opacity:1}75.3731%,100%{opacity:0}}</style>
 <rect x="802" y="82" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="802" y="82" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d102"/>
-<style>@keyframes d102{0%{opacity:1}76.1194%,100%{opacity:0}}</style>
 <rect x="802" y="98" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="802" y="98" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d103"/>
-<style>@keyframes d103{0%{opacity:1}76.8657%,100%{opacity:0}}</style>
 <rect x="818" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="818" y="2" width="12" height="12" rx="3" fill="#ffda8f" class="dot" style="animation-name:d110"/>
-<style>@keyframes d110{0%{opacity:1}82.0896%,100%{opacity:0}}</style>
 <rect x="818" y="18" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="818" y="34" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="818" y="34" width="12" height="12" rx="3" fill="#d46d99" class="dot" style="animation-name:d108"/>
-<style>@keyframes d108{0%{opacity:1}80.5970%,100%{opacity:0}}</style>
 <rect x="818" y="50" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="818" y="66" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="818" y="82" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="818" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <rect x="834" y="2" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="18" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="34" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="50" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="66" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="82" width="12" height="12" rx="3" fill="#292746"/>
-<rect x="834" y="98" width="12" height="12" rx="3" fill="#292746"/>
 <g transform="translate(16 48)" class="body" style="animation-delay:-0.62500s">
 <rect x="2" y="2" width="12" height="12" rx="4" fill="#358794"/>
 </g>
